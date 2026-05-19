@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="font_8">8sp</dimen>
+    <dimen name="font_5">5sp</dimen>
+</resources>

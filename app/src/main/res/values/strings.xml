@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">StepGuideView</string>
+
+    <string name="card_title">Featured</string>
+    <string name="card_subtitle">Discover the latest features of the app</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_start_guide">Start Guide</string>
+
+    <string name="guide_profile_title">Profile</string>
+    <string name="guide_profile_desc">Tap here to view and edit your account information.</string>
+
+    <string name="guide_notification_title">Notifications</string>
+    <string name="guide_notification_desc">See all your latest notifications and app updates here.</string>
+
+    <string name="guide_card_title">Featured Section</string>
+    <string name="guide_card_desc">This area displays recommended features and content curated just for you.</string>
+
+    <string name="guide_search_title">Search</string>
+    <string name="guide_search_desc">Quickly find any content within the app.</string>
+
+    <string name="guide_settings_title">Settings</string>
+    <string name="guide_settings_desc">Customize the app\'s appearance, language, and preferences here.</string>
+</resources>
